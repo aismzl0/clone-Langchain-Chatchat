@@ -1,0 +1,41 @@
+# Python 虚拟环境
+.venv/
+venv/
+env/
+
+# Python 编译缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# 向量数据库本地存储 (Chroma)
+chroma_外部向量持久化存储/
+chroma_db/
+
+# 生成的数据文件
+md5.txt
+*.sqlite3
+*.db
+
+# 环境变量文件 (里面可能存 API Key，绝对不能提交)
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
